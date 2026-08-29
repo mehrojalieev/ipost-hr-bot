@@ -5,7 +5,7 @@ export const company = {
   site: "https://ipost.uz",
   hr: {
     name: { uz: "Nematova Dildora (HR menejer)", ru: "Нематова Дильдора (HR-менеджер)" },
-    phone: "+998 90 123 45 67",
+    phone: "+998 95 832 70 72",
     username: "@hripost",
     workingHours: { uz: "Du–Sha, 09:00–18:00", ru: "Пн–Сб, 09:00–18:00" },
   },
